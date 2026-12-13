@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">Aaditya Mohite</h1>
+<p align="center">
+  Founder of <a href="https://elqora.in/">ELQORA</a> · Computer Engineering student · Pune, India
+</p>
 
-<!--
-**Aaditya8888376/Aaditya8888376** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build interactive web apps and tools for exploring market data.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ELQORA · Crypto derivatives analytics
+A web platform for exploring options data, order flow, and on-chain whale activity.
+
+[Explore ELQORA](https://elqora.in/) · [Open the free charts](https://elqora.in/charts)
+
+### Chronos · Earth Replay
+An interactive globe that lets you pick a date and explore what happened around the world. I worked on connecting the map experience to the team's dashboard. We built it in three days and took first place at our hackathon.
+
+## Tools I work with
+
+Next.js · React · Java · C · C++
