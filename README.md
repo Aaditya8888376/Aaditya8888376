@@ -13,7 +13,8 @@ A web platform for exploring options data, order flow, and on-chain whale activi
 [Explore ELQORA](https://elqora.in/) · [Open the free charts](https://elqora.in/charts)
 
 ### Chronos · Earth Replay
-An interactive globe that lets you pick a date and explore what happened around the world. I worked on connecting the map experience to the team's dashboard. We built it in three days and took first place at our hackathon.
+
+I built Chronos independently in three days. It’s an interactive globe that lets you pick a date and explore what happened around the world. Chronos took first place at a hackathon.
 
 ## Tools I work with
 
